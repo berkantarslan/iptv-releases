@@ -1,20 +1,20 @@
 {
-    "latestVersion":  "1.0.1",
-    "latestBuild":  2,
+    "latestVersion":  "1.0.2",
+    "latestBuild":  3,
     "minSupportedVersion":  "1.0.0",
     "mandatory":  false,
     "changelog":  {
-                      "tr":  "Mobilde tam ekran geri tuşu düzeltmesi, ortalanmış oynat/duraklat, Daha Sonra İzle, PiP siyah ekran düzeltmesi ve kumanda tuşları, arka plan/hızlandırılmış indirmeler, Stretch modu; Android TV tam boy döngüsel yan menü, otomatik sekme geçişi ve simgeye daralma, ön izlemeli tarayıcı, klavyesiz profil gezintisi, oynatıcı ayarları \u0026 hızlı sarma çubuğu; tüm aramalarda kategori kutucukları ve özelleştirilebilir bölüm sıralaması.",
-                      "en":  "Mobile fullscreen Back fix, centered play/pause, Watch Later, PiP black-screen fix \u0026 controls, background/accelerated downloads, Stretch aspect mode; Android TV full-height looping sidebar with auto tab switch \u0026 icon collapse, browser preview, keyboard-free profile traversal, TV player settings \u0026 scrubbing seek bar; category search boxes and customizable section ordering."
+                      "tr":  "Android TV yan menü geçişindeki kasma giderildi, odaklanan arama barının sol kenar kırpılması düzeltildi; Canlı TV, Diziler ve Filmler sekmelerine geçerken imlecin doğrudan ilk içerik kartından başlaması release sürümde sağlandı.",
+                      "en":  "Eliminated Android TV sidebar focus transition lag, fixed focused search bar left-edge clipping, and ensured release builds focus the first content item directly when entering Live TV, Series, and Movies tabs."
                   },
     "androidApkUrls":  {
-                           "arm64-v8a":  "https://github.com/berkantarslan/iptv-releases/releases/download/v1.0.1/app-arm64-v8a-release.apk",
-                           "armeabi-v7a":  "https://github.com/berkantarslan/iptv-releases/releases/download/v1.0.1/app-armeabi-v7a-release.apk",
-                           "x86_64":  "https://github.com/berkantarslan/iptv-releases/releases/download/v1.0.1/app-x86_64-release.apk"
+                           "arm64-v8a":  "https://github.com/berkantarslan/iptv-releases/releases/download/v1.0.2/app-arm64-v8a-release.apk",
+                           "armeabi-v7a":  "https://github.com/berkantarslan/iptv-releases/releases/download/v1.0.2/app-armeabi-v7a-release.apk",
+                           "x86_64":  "https://github.com/berkantarslan/iptv-releases/releases/download/v1.0.2/app-x86_64-release.apk"
                        },
     "androidSha256":  {
-                          "arm64-v8a":  "727bc49d249cf6aecd3787cf7529b77ca2484284864bc1226115f8ea83bb4cff",
-                          "armeabi-v7a":  "9ae8f9d626792dad52897353eaf6c92aba9512c87e2025cc03b6a58235f79e4c",
-                          "x86_64":  "ea27dd462ba205e83d21afe9940513c05460e076236afa7ddf3ad64b0ed711e2"
+                          "arm64-v8a":  "af58ffc2361c30d47e07c19289429f8c37bc6aa63757aeba5c753ad32b98d9fa",
+                          "armeabi-v7a":  "bcd72bfa96ddc1ad5a3a6e7c6e72956251f5dcb29f5ff84ee18d99a212561323",
+                          "x86_64":  "2af8a30cde7a99833ae93c1db2bc5bd9d6e7dec9554290e42e6514f0d3969ef5"
                       }
 }
